@@ -12,7 +12,7 @@
     - **Google Play:** [(https://play.google.com/store/apps/details?id=com.jshu.filetransferclient)](https://play.google.com/store/apps/details?id=com.jshu.filetransferclient)
     - **JioStore:** Contributed to multiple production Android applications used by millions of users.
 
-  - **Google Play:** [(https://play.google.com/store/apps/details?id=com.andha_coder.firstcompose)](https://play.google.com/store/apps/details?id=com.andha_coder.firstcompose)
+  - **Google Play:** [(https://play.google.com/store/apps/details?id=com.jshu.photoresizer)](https://play.google.com/store/apps/details?id=com.jshu.photoresizer)
 
 
 - 💡 I’m always looking to improve my applications. If you try the app, I'd greatly appreciate your feedback, suggestions, or feature requests to help make it even better.
